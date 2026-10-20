@@ -33,9 +33,19 @@
   },
   "pointset": {
     "points": {
+      "active_fault_code": {
+        "baseline_value": "NONE",
+        "ref": "CSV/1#present_value",
+        "type": "string"
+      },
+      "cooling_request_count": {
+        "baseline_value": 3,
+        "ref": "AV/4#present_value",
+        "units": "no-units"
+      },
       "filter_alarm_pressure_status": {
         "ref": "BV/11#present_value",
-        "units": "No-units"
+        "type": "boolean"
       },
       "filter_differential_pressure_sensor": {
         "baseline_tolerance": 2.0,
@@ -47,6 +57,24 @@
         "baseline_value": 98,
         "units": "Bars",
         "writable": true
+      },
+      "occupancy_mode": {
+        "baseline_value": "1",
+        "ref": "MV/1#present_value",
+        "values": {
+          "1": "OCCUPIED",
+          "2": "UNOCCUPIED",
+          "3": "STANDBY",
+          "4": "BYPASS"
+        }
+      },
+      "supply_fan_run_status": {
+        "baseline_value": "1.0",
+        "ref": "BV/2#present_value",
+        "values": {
+          "0.0": "OFF",
+          "1.0": "ON"
+        }
       }
     }
   },
