@@ -4,6 +4,10 @@
   },
   "localnet": {
     "families": {
+      "bacnet": {
+        "addr": "1042",
+        "network": "9289"
+      },
       "vendor": {
         "addr": "171",
         "network": "3"
